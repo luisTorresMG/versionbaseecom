@@ -30,7 +30,7 @@ export class CampaignAddComponent implements OnInit {
   channelSales: ChannelSales;
   ListChannelSales: any[];
   ListCodChannel = '';
-  campaign: Campaign;
+  campaign!: Campaign;
   paginacion: any = {};
   campaignPlan = new CampaignPlan(0, 0, 0, '', 0, '');
   campaignRenov = new CampaignRenov(0, 0, 0, '', '', '1', 0, '', false);
@@ -273,7 +273,7 @@ export class CampaignAddComponent implements OnInit {
     return Rpta;
   }
 
-  addCampaignRenov(tipoDoc: Number, numeroDoc: string, placa: string, origin) {
+  addCampaignRenov(tipoDoc: number, numeroDoc: string, placa: string, origin) {
     placa = placa.toUpperCase();
     if (
       tipoDoc <= 0 ||
