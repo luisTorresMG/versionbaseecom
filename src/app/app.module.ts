@@ -84,6 +84,6 @@ import { ServiceWorkerModule } from '@angular/service-worker';
     },
   ],
   bootstrap: [AppComponent],
-  entryComponents: [LogoutDialogComponent],
+//   entryComponents: [LogoutDialogComponent],
 })
 export class AppModule {}

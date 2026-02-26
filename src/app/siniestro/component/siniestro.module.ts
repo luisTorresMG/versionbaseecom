@@ -96,6 +96,6 @@ registerLocaleData(localeEs, 'es');
   
     ],
     bootstrap: [RegistSiniestroSoatComponent],
-    entryComponents: [LogoutDialogComponent],
+    // entryComponents: [LogoutDialogComponent],
   })
   export class SiniestroModule {}
