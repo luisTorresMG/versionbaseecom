@@ -2,7 +2,9 @@
 import configTemplate from '../../../../assets/json/config-template.json';
 import configVariables from '../../../../assets/json/config-variables.json';
 import { environment } from '../../../../environments/environment';
+import { Injectable } from "@angular/core";
 
+@Injectable()
 export class CommonMethods {
   /**
  * Convierte una lista en un texto html para ser mostrado en los pop-up de alerta
